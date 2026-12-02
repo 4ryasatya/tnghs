@@ -236,6 +236,23 @@ td.best {
     border: 1px solid var(--line)
 }
 
+.sources {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--mute);
+    font-size: 13.5px
+}
+
+.sources ul {
+    margin: 6px 0 16px;
+    padding-left: 18px
+}
+
+.sources b {
+    color: var(--ink)
+}
+
 .logos {
     display: flex;
     flex-wrap: wrap;
